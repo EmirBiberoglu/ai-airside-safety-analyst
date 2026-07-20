@@ -1,0 +1,15 @@
+﻿# Core application
+streamlit==1.59.1
+requests==2.34.2
+numpy==2.4.6
+Pillow==12.3.0
+
+# Object detection
+ultralytics==8.4.90
+
+# Anomaly detection
+anomalib==2.5.0
+
+# Runtime tested with the CPU build
+torch==2.8.0
+torchvision==0.23.0

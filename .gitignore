@@ -1,0 +1,21 @@
+﻿.venv/
+.venv-train/
+__pycache__/
+*.pyc
+.streamlit/
+.env
+data/
+runs/
+results/
+outputs/
+*.cache
+*.zip
+.vscode/
+.idea/
+Thumbs.db
+
+# Ignore untracked model downloads, but publish project checkpoints
+models/*
+!models/README.md
+!models/fod_yolo11n_fod_a_v1.pt
+!models/patchcore_airside_prototype.ckpt
