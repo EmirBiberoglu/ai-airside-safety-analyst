@@ -87,3 +87,7 @@ For research, demonstration, and decision-support experimentation only. It must 
 
 This project is distributed under the GNU Affero General Public License v3.0.
 See LICENSE and THIRD_PARTY_NOTICES.md.
+
+## External evaluation
+
+A preliminary external-data evaluation and its limitations are documented in [docs/EXTERNAL_EVALUATION.md](docs/EXTERNAL_EVALUATION.md).
